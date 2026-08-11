@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**考试速通提示词：把零散课程资料整理成可复习、可推导、可刷题的知识网络。**
+**考试速通提示词：把零散课程资料整理成知识网络和便于复习的思维导图。**
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 ![Made for](https://img.shields.io/badge/made%20for-exam%20review-blue)
